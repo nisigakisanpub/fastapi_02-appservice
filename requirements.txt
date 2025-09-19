@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+uvicorn-worker
+gunicorn
+jinja2
+python-multipart
